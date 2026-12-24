@@ -1,22 +1,21 @@
 {
-  "version": "1.0.0",
-  "released": "2026-12-23",
-  "headline": "Every score, in one trusted place.",
-  "intro": "CA Sheet puts your continuous assessment records, class rosters and conduct logs on your phone, organised the way your school prints them.",
-  "lead": "In this first release you can:",
+  "version": "1.0.1",
+  "released": "2026-12-24",
+  "headline": "Bring your computer records to your phone.",
+  "intro": "Version 1.0.1 fixes the problems found on real phones and lets you move your records from the CA Sheet computer app.",
+  "lead": "In this update:",
   "highlights": [
-    "Mark scores one student at a time with big score tiles and a number pad.",
-    "See classes, sheets and student results at a glance.",
-    "Print the exact A4 landscape CA sheet, or save it as a PDF.",
-    "Keep your records encrypted on your phone, fully offline.",
-    "Back up and restore your records, and share the backup.",
-    "Choose from five colour themes, with dark mode."
+    "Import the CA Sheet Data folder from your computer (as a ZIP) and sign in with the same username and password.",
+    "Restore .casbak backups made on the computer: they can now be picked from the phone.",
+    "A cleaner layout: nothing hides under the status bar, and buttons stay inside their cards.",
+    "Clearer sign-in boxes: the typed text no longer sits on top of its label.",
+    "The backups list is easier to use, with large Restore and Delete buttons."
   ],
-  "outro": "Download today and spend less time on paperwork.",
+  "outro": "Update today and keep your records in one place.",
   "tagline": "CA Sheet by Akinrele Stephen (HAXIDEB)",
   "android": {
-    "file": "downloads/CA-Sheet-1.0.0.apk",
-    "size": 3901006,
-    "sha256": "24c2d08ddcfbda59b41d7901a31dae478cd5111bafc657d03d10bef2fd29968b"
+    "file": "downloads/CA-Sheet-1.0.1.apk",
+    "size": 3904418,
+    "sha256": "7f1e9fa9d1058da7a9f3e1ddb02bf658b9bb81a56c49b9d2ed8c479f277b4f89"
   }
 }
