@@ -1,10 +1,11 @@
 {
-  "version": "1.5.0",
-  "released": "2026-12-22",
+  "version": "1.6.0",
+  "released": "2026-12-29",
   "headline": "Your membership. Your finances. All in one place.",
   "intro": "Introducing JEF Member, designed to make managing your membership easier, faster and more convenient.",
   "lead": "With this release, you can:",
   "highlights": [
+    "Get an alert for every new transaction on your account.",
     "Easily access your member details and financial records.",
     "View your savings, capital contributions and loan information.",
     "Submit requests and send funds to other members.",
@@ -18,9 +19,11 @@
     "Your membership. Your finances. All in one place."
   ],
   "android": {
-    "file": "downloads/JEF-Member-1.5.0.apk",
-    "size": 3612162,
-    "sha256": "753f7f229f7b4ec236d4d7074c2b0b8c575bfa7dc5199e94ede6afbe6be08ea7"
+    "file": "downloads/JEF-Member-1.6.0.apk",
+    "size": 3613286,
+    "sha256": "340fa8e45ee617c924822042c490486cc1c1ff037bc21f504b5fbe997c162a50"
   },
-  "windows": null
+  "windows": {
+    "telegram": "REPLACE-WITH-YOUR-TELEGRAM-CHANNEL-LINK"
+  }
 }
